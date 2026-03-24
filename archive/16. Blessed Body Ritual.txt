@@ -1,0 +1,279 @@
+﻿Excellent — we’ll continue in the same system-design format as Document A: analytical, professional, ready for implementation.
+Below is the complete and cohesive Document B: Blessed Body / Prevention Ritual draft.
+This represents the non-combat counterpart to the Chained Demon Interrogation — a ritual that deals not with punishment, but with containment, prevention, and human cooperation under tension.
+
+
+
+
+---
+
+
+📜 Document B — Blessed Body / Prevention Ritual (System Design)
+
+
+Overview
+
+
+The Blessed Body Ritual is a civilian-oriented ceremony that reinforces a subject’s spiritual resistance to possession and corruption.
+Unlike the Chained Demon Interrogation (which purges active threats), the Prevention Ritual stabilizes vulnerable individuals and regions exposed to demonic residue.
+
+
+Narratively, these scenes form the quiet half of the priest’s duty — intimate, uneasy visits that test both his faith and the trust of ordinary people.
+
+
+
+
+---
+
+
+1. Purpose and Tone
+
+
+Purpose
+
+
+To provide a non-lethal, cooperative ritual system that still carries the psychological tension and moral ambiguity of Holy Defilement.
+
+
+To let the player manage relationships, maintain towns, and gather world information between major arcs.
+
+
+
+
+Tone Goals
+
+
+Half confession, half diagnosis.
+
+
+Townsfolk whisper the priest’s arrival like an omen — salvation that feels invasive.
+
+
+Every gesture must balance tenderness with authority.
+
+
+
+
+
+
+---
+
+
+2. Ritual Structure
+
+
+Phase        Description        Gameplay Function
+
+
+Phase 1 — Consent and Preparation        NPC’s condition is assessed (fatigue, nightmares, recent corruption exposure).        Player chooses approach (Comforting / Formal / Authoritative) → sets baseline Trust and Tension.
+Phase 2 — Faith Resonance Check        Initial contact through chant, scripture, or symbolic gesture.        Consumes Grace; reveals Purity / Doubt levels; unlocks optional Inspection actions.
+Phase 3 — Blessing Sequence        Energy transfer and synchronization of aura.        Three Blessing Tiers (see below) modify Trust, Grace, and Corruption values.
+Phase 4 — Stabilization        Priest channels final Grace pulse to seal the subject’s spiritual flow.        If Corruption ≤ threshold → Success (+Town Purity); else → Relapse Risk event.
+Phase 5 — Departure / Aftercare        NPC feedback, gossip, or gratitude; entity remarks on “restraint.”        Updates Reputation meter and unlocks follow-up requests.
+
+
+
+
+
+
+---
+
+
+3. Core Gauges and Resources
+
+
+Gauge        Meaning        Effect / Risk
+
+
+Trust        NPC’s willingness to cooperate.        Low Trust → refusal or panic events; High Trust → bonus information.
+Purity / Doubt        Subject’s internal balance between faith and fear.        High Purity reduces Grace costs; High Doubt raises Tension and entity interference.
+Tension        Emotional stress during ritual.        High Tension makes gauges unstable (+/– swing each turn).
+Grace        Priest’s spiritual reserve.        Spent for calm approaches and Blessing Tiers; 0 Grace → forced use of Life Force.
+Life Force        Used for emergency stabilization or overpowering corruption.        Raises Corruption and reduces Reputation.
+Corruption Residue        Invisible infection marker left by nearby demons.        Increases each day without ritual maintenance.
+
+
+
+
+
+
+---
+
+
+4. Blessing Tiers (Interaction Actions)
+
+
+Each Blessing Tier is a controlled spiritual contact performed through prayer, gesture, or symbolic marking. They represent how deeply the priest channels Grace into the subject’s body and spirit.
+
+
+Tier        Cost        Effect        Narrative Framing
+
+
+Tier I — Surface Blessing        –1 Grace        +Small Trust, –Small Tension        Simple prayer and touch of light over sigils; warm and public.
+Tier II — Inner Seal Alignment        –2 Grace, –1 Focus        +Moderate Purity, +Small Corruption Residual Risk        The priest traces a circle of light over the heart or forehead to recalibrate the subject’s aura.
+Tier III — Resonant Bonding Rite        –3 Grace, –2 Focus        +High Purity, –Large Tension, +Entity Comment Chance        A rare rite performed only when possession risk is imminent; faith energy flows through both souls until stability is restored.
+
+
+
+
+Usage Rules
+
+
+Only one Tier III per day per NPC.
+
+
+Performing Tier III without enough Grace triggers an Entity Interference cut-in.
+
+
+
+
+
+
+---
+
+
+5. Dialogue and Choice Types
+
+
+Choice Type        Resource Bias        Effect        Example Tone
+
+
+Reassuring Word        Grace –1        +Trust, –Tension        “You’ve endured enough. Let me carry the fear for you.”
+Ritual Inquiry        Focus –1        +Purity Insight        “Describe the dream that follows you. Its shape matters.”
+Strict Command        Life Force –1        +Immediate Compliance, +Tension        “Hold still. You resist blessing like a sinner resists mercy.”
+
+
+
+
+Incorrect choice chains increase Tension and may cause the subject to reject further contact, forcing the player to return another day or risk a Cursed sub-ritual.
+
+
+
+
+---
+
+
+6. Outcome Matrix
+
+
+Ending State        Conditions        Result        Narrative Impact
+
+
+Successful Blessing        Purity ≥ 70%, Tension ≤ 40%        Subject stabilized, Corruption Residue reset.        Raises Town Purity and Priest Reputation.
+Partial Containment        Purity 40–69%, Corruption ≥ 50%        Temporary relief; demon activity returns in 3–5 days.        Unlocks Follow-Up Ritual Mission.
+Cursed Rebound        Tension ≥ 80% or Grace = 0        Blessing fails, Corruption transfers to Priest.        Adds +1 Moral Weight, entity intervention scene.
+
+
+
+
+
+
+7. Environmental Integration
+
+
+Towns and Regions: Each town has a Purity index that decays over time. Performing Blessed Body Rituals stabilizes that region and delays new demon spawns.
+
+
+NPC Rotations: Certain characters cycle between resistant, fearful, and grateful states depending on how often they’ve been blessed.
+
+
+Entity Behavior: The Entity often taunts the Priest for his “gentle touch,” suggesting that restraint is just another form of denial.
+
+
+
+
+8. Presentation and Feedback
+
+
+Visual Style
+
+
+Daylight settings contrasting with the dark Interrogation chambers.
+
+
+Golden sigils, soft bloom lighting for Grace-heavy rituals.
+
+
+Subtle camera tilt or breathing filters during high Tension.
+
+
+
+
+Audio Feedback
+
+
+Choir hum that rises or detunes with Corruption.
+
+
+Ambient village sounds fading out as Grace flows — a mechanical indicator of focus.
+
+
+
+
+UI Signals
+
+
+Grace meter pulses with color temperature (blue = stable, red = strained).
+
+
+Purity gauge linked to NPC portrait expression changes.
+
+
+
+
+
+
+---
+
+
+9. Narrative Integration and Progression
+
+
+Context in Story
+
+
+Used between major arcs or after catastrophic events to rebuild faith and stability.
+
+
+Demonstrates the Priest’s dual role as protector and intruder.
+
+
+Gives towns individual identity through NPC dialogue variations and rumor systems.
+
+
+
+
+Long-Term Consequences
+
+
+Performing too many Tier II/III rites without rest lowers the Priest’s Focus permanently.
+
+
+High Reputation unlocks cooperation from church officials and access to rare texts.
+
+
+Low Reputation leads to fearful towns and higher Corruption growth rate in regions.
+
+
+10. Example Scenario
+
+
+> At dusk, the priest kneels in a candle-lit barn. The farmer’s daughter stares, unsure whether to cross herself or run.
+
+
+Priest: “Your nightmares began after the river lights returned, yes? Let me listen to the pulse of your spirit.”
+Choice A – Reassuring Word: “This won’t hurt. Think of light filling the cracks.”
+Choice B – Strict Command: “Be still. If you move, the mark will spread.”
+Choice C – Ritual Inquiry: “Do you still dream of the river? Does it whisper your name?”
+
+
+The sigil glows; wind bends the candle flames inward. The Entity chuckles faintly, unseen.
+
+
+
+
+Summary
+
+
+The Blessed Body Ritual system transforms peaceful maintenance scenes into moral puzzles.
+Each session is a small-scale duel of trust and restraint, mirroring the larger conflicts of Holy Defilement: salvation earned through discomfort, purity maintained by risking corruption.

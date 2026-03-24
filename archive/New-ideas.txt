@@ -1,0 +1,1915 @@
+﻿Absolutely — here’s a Canon Diff Sheet you can hand to Codex later as the “new direction” layer over the current files.
+
+
+I’m treating this as:
+
+
+Current file direction
+
+
+New canon direction
+
+
+Why you’re changing it / what you’re going for
+
+
+What kind of file action it needs
+(keep / revise / replace / archive)
+
+
+
+
+I’m anchoring this against the current uploaded docs around the Priest profile, Witch Games, and Bound Witch town-model.   
+
+
+
+
+---
+
+
+Canon Diff Sheet
+
+
+New decisions and the direction you’re aiming for
+
+
+
+
+---
+
+
+1. Sunshine Residence is no longer a relatively simple survival-horror prologue
+
+
+Current file direction:
+Sunshine Residence reads more like a Witch Game survival tragedy with general breaches, rationing, humiliation, the accidental vow, and massacre. The existing Witch Game material is broad and conceptual, not specifically tuned to the Residence as an extended party-game social grinder. 
+
+
+New canon direction:
+Sunshine Residence becomes a Zathura / Jumanji / Alice-in-Borderland Hearts-style trapped-house game, built out of recognizable college party games that escalate into social cruelty, coercion, hidden rules, hollows, resource politics, and moral collapse.
+
+
+What you’re going for:
+You want the Residence to feel like:
+
+
+a contained ecosystem
+
+
+a social tragedy first
+
+
+a slow decay toward massacre, not one sudden collapse
+
+
+a place where players actually understand why these deaths matter
+
+
+
+
+You want the massacre to feel like the end point of:
+
+
+embarrassment
+
+
+exclusion
+
+
+betrayal
+
+
+ration politics
+
+
+sealed-room choices
+
+
+party-game pressure
+
+
+delayed consequences
+
+
+
+
+File action:
+Replace / rewrite the current Sunshine Residence file into a larger Sunshine Residence Incident v2.
+
+
+
+
+---
+
+
+2. Sunshine Residence should be set in the second semester, not the very beginning
+
+
+Current file direction:
+The existing prologue and timeline materials still lean toward “moving in / just before classes / early student life.”
+
+
+New canon direction:
+The incident happens after a period of lived-in college life, closer to the start of second semester, when:
+
+
+social hierarchies are already formed
+
+
+couples already exist
+
+
+the protagonist has already failed to fit in
+
+
+resentment already has history
+
+
+
+
+What you’re going for:
+You want:
+
+
+deaths to hurt more
+
+
+the social world to feel already alive
+
+
+Anthony’s bitterness to feel earned, not instantaneous
+
+
+the Residence to be the graveyard of a life that had already settled badly
+
+
+
+
+File action:
+Revise the prologue and timeline.
+
+
+
+
+---
+
+
+3. Witch Games in Sunshine Residence should be explicitly party-game-shaped, not mostly abstract or symbolic
+
+
+Current file direction:
+The existing Witch Game document is strong conceptually, but it frames games more broadly as domain-like emotional-rule systems with examples like confession, seduction, punishment, temptation, etc. 
+
+
+New canon direction:
+For Sunshine Residence specifically, Witch Games should feel like:
+
+
+party games for young adults
+
+
+coercive social dares
+
+
+intimacy and humiliation under rules
+
+
+elimination by vibe, social standing, and hidden conditions
+
+
+occasional explicit sacrifice or forced selection moments
+
+
+
+
+What you’re going for:
+You don’t want this part to feel abstract or too literary too early.
+You want it to feel:
+
+
+socially recognizable
+
+
+uncomfortable
+
+
+immediate
+
+
+ugly in a human way
+
+
+
+
+This becomes the building block for the tone of the whole game later.
+
+
+File action:
+Revise Witch Game materials with a Residence-specific supplement.
+
+
+
+
+---
+
+
+4. The sealing stones are now a major ongoing meta-game, not just incidental artifacts
+
+
+Current file direction:
+Stones exist as sealing devices and survival tools, but they are not yet fully framed as a parallel social economy.
+
+
+New canon direction:
+The stones become part of a long-running survival game:
+
+
+who gets a sealed room
+
+
+who gets protection
+
+
+who is isolated
+
+
+who is “too dangerous” to keep inside
+
+
+when resources are spent too early
+
+
+how hollow presence destabilizes rooms
+
+
+
+
+What you’re going for:
+You want room-sealing to expose:
+
+
+favoritism
+
+
+soft cruelty
+
+
+bureaucratic sacrifice
+
+
+the beginning of Anthony’s later doctrine that “containment is mercy”
+
+
+
+
+File action:
+Revise Sunshine Residence systems appendix.
+
+
+
+
+---
+
+
+5. Hollows are now fully unified with Merger failures, possession, and Witch induction
+
+
+Current file direction:
+The existing Hollow logic in Sunshine Residence materials was more local and “zombie-like,” while broader canon had not yet been fully unified.
+
+
+New canon direction:
+Hollows are now one unified state:
+
+
+Cursed Energy saturation exceeds soul capacity
+
+
+can happen in Witch Games
+
+
+can happen by witch induction
+
+
+can happen through demon possession
+
+
+can happen in failed merger trials
+
+
+
+
+Inside Sunshine Residence, survivors think of them as:
+
+
+broken people
+
+
+zombies
+
+
+feral classmates
+
+
+
+
+Outside, trained groups know:
+
+
+they are irreversible
+
+
+they must be killed
+
+
+
+
+What you’re going for:
+You want a single metaphysical category across the whole setting, and Sunshine Residence becomes the place where Anthony learns the emotional version of that truth.
+
+
+File action:
+Revise Hollow material and add a Sunshine Residence Hollow supplement.
+
+
+
+
+---
+
+
+6. Outside the veil, people should witness fragments, not full truth
+
+
+Current file direction:
+The world already has conceptual support for Witch Games, visibility, and partial understanding, but the specific outside-witness system for Sunshine Residence is not yet fully consolidated. 
+
+
+New canon direction:
+Outsiders can:
+
+
+hear fragments
+
+
+feel emotional resonance
+
+
+sometimes get visions
+
+
+witness the window opening
+
+
+hear Anthony condemning others out of context
+
+
+see monsters or shadows around the building
+
+
+fail to record anything cleanly on devices
+
+
+
+
+What you’re going for:
+You want:
+
+
+partial public understanding
+
+
+enough evidence for blame
+
+
+not enough evidence for certainty
+
+
+softer but still brutal guilt around Anthony
+
+
+
+
+This supports:
+
+
+his social condemnation
+
+
+the journalist’s reframing
+
+
+the Church’s narrative capture
+
+
+the world remaining skeptical instead of collapsing into certainty
+
+
+
+
+File action:
+Add a dedicated Visibility / Veil Leakage section to world rules and Sunshine Residence.
+
+
+
+
+---
+
+
+7. The world is secular-modern, but supernatural evidence resists stable proof
+
+
+Current file direction:
+The uploaded material already treats modern interpretations as scientific, theological, and mythic misreadings of the same law, and shows the world not fully understanding supernatural truth. 
+
+
+New canon direction:
+The world should operate like this:
+
+
+people can sometimes see supernatural things with the naked eye
+
+
+cameras, recordings, and proof fail or become ambiguous
+
+
+reality and interpretation “correct themselves” enough to preserve skepticism
+
+
+governments, churches, secret police, and occult groups know more than the public
+
+
+major anomaly zones can still remain half-conspiracy, half-black-zone mystery
+
+
+
+
+What you’re going for:
+You want:
+
+
+a recognizably modern secular world
+
+
+room for conspiracy, denial, memes, rumor, and institutional secrecy
+
+
+supernatural escalation without global panic realism swallowing the setting
+
+
+
+
+File action:
+New file: World State & Visibility Rules.
+
+
+
+
+---
+
+
+8. Anthony’s story should be less about constant witch battles and more about duty, politics, and life between crises
+
+
+Current file direction:
+The Priest file emphasizes his guilt, repression, and bound-witch significance, but still reads very centered on his supernatural role and Authority logic. 
+
+
+New canon direction:
+There should be much more time spent on:
+
+
+priest duties
+
+
+sermons
+
+
+town life
+
+
+confessional / counseling style scenes
+
+
+Church politics
+
+
+occult club interactions
+
+
+possessions, hauntings, lower-tier cases
+
+
+hanging out, drama, ordinary obligations
+
+
+maintenance rituals and post-battle relationships
+
+
+
+
+What you’re going for:
+You want:
+
+
+contrast
+
+
+budget relief
+
+
+burnout prevention
+
+
+room for control/corruption themes outside nonstop Witch escalation
+
+
+a game where not every scene is trying to be “the most important scene”
+
+
+
+
+File action:
+New file: Game Structure Bible and Priest Duties / Daily Life notes.
+
+
+
+
+---
+
+
+9. Fewer witches, but each one matters much more
+
+
+Current file direction:
+The Bound Witch and town-adaptation materials already support recurring witches, maintenance, and local adaptation, but still imply a broader ecosystem of many incidents and many towns adapting over time. 
+
+
+New canon direction:
+You now want:
+
+
+fewer total witches
+
+
+each witch to be a major entity
+
+
+each witch to stay relevant longer
+
+
+Holy Defilement to be used on all major witches
+
+
+more post-battle time with each witch
+
+
+more maintenance and ongoing relationship rather than many disposable villains
+
+
+
+
+What you’re going for:
+This helps:
+
+
+reduce repetition
+
+
+deepen character relationships
+
+
+make each witch feel like a real metaphysical force
+
+
+justify long maintenance content and recurring story weight
+
+
+
+
+File action:
+Revise Bound Witches into a lower-count, deeper-focus model.
+
+
+
+
+---
+
+
+10. Bound witches are moving from “regional hazards” toward “core continuing cast”
+
+
+Current file direction:
+The town adaptation document is excellent at showing how a town bends around a bound witch and how the Priest becomes a civic maintenance figure. 
+
+
+New canon direction:
+That remains useful, but the emphasis shifts toward:
+
+
+each bound witch remaining deeply relevant to the ongoing story
+
+
+the Priest having repeated, intimate, politically awkward, and mechanically varied interactions with them
+
+
+maintenance rituals taking a bigger role than constant new hunts
+
+
+
+
+What you’re going for:
+You want post-battle witches to feel like:
+
+
+prisoners
+
+
+collaborators
+
+
+burdens
+
+
+mirrors
+
+
+recurring relationship engines
+
+
+
+
+Not just worldbuilding residue.
+
+
+File action:
+Revise, not discard. Keep the strong town logic, but refocus the document around fewer, more central witches.
+
+
+
+
+---
+
+
+11. Main Story and Short Stories are now clearly separate modes
+
+
+Current file direction:
+This split is not formalized in the file set.
+
+
+New canon direction:
+You now want:
+
+
+Main Story
+
+
+theory-driven
+
+
+plot-forward
+
+
+serious
+
+
+low-stat or no-stat
+
+
+fights resolved through understanding the power system and emotional logic
+
+
+not every witch fight is a long erotic mechanical system
+
+
+
+
+Short Stories / Side Content
+
+
+replayable
+
+
+per-witch stat systems
+
+
+route outcomes
+
+
+unlockable moves, rituals, positions
+
+
+more explicit mechanical exploration
+
+
+canon-soft or non-canon outcomes
+
+
+
+
+What you’re going for:
+You want to protect the main story from:
+
+
+mechanical bloat
+
+
+erotic repetition
+
+
+needing to justify every fetish or loop
+
+
+
+
+And you want side content to absorb:
+
+
+complicit erotic mechanics
+
+
+replay value
+
+
+extra ritual experimentation
+
+
+daily-life or post-battle exploration
+
+
+
+
+File action:
+New file: Main Story vs Short Stories Structure.
+
+
+
+
+---
+
+
+12. Combat is now two-mode
+
+
+Current file direction:
+Not formalized.
+
+
+New canon direction:
+You now have:
+
+
+Party / squad combat
+
+
+Dohna-Dohna-like:
+
+
+party vs one
+
+
+party vs party
+
+
+lower entities
+
+
+exorcism teams
+
+
+bigger outbreaks
+
+
+
+
+One-on-one ritual combat
+
+
+JSK-style:
+
+
+witch cores
+
+
+Holy Defilement
+
+
+binding
+
+
+intimate metaphysical confrontations
+
+
+
+
+What you’re going for:
+This reduces repetition and supports your story’s dual logic:
+
+
+public duty vs private corruption
+
+
+team action vs intimate ritual
+
+
+tactical combat vs emotional domination
+
+
+
+
+File action:
+New file inside game structure / combat bible.
+
+
+
+
+---
+
+
+13. The game should feel like levels with multiple chapters, not one uninterrupted linear track
+
+
+Current file direction:
+No formal game-structure doc yet supports this.
+
+
+New canon direction:
+Story progression should happen in:
+
+
+levels / regions / phases
+
+
+each containing multiple chapters
+
+
+some mandatory
+
+
+some optional
+
+
+some repeatable
+
+
+selected through a hub / town map rather than a flat menu
+
+
+
+
+Examples:
+
+
+go to a sermon chapter
+
+
+investigate a possession
+
+
+meet occult girls
+
+
+handle a bound-witch maintenance ritual
+
+
+choose a case in the town
+
+
+
+
+What you’re going for:
+You want player breathing room and some agency over:
+
+
+tone
+
+
+pacing
+
+
+difficulty
+
+
+mission length
+
+
+
+
+without turning the game into a full sandbox or dating sim.
+
+
+File action:
+New file: Chapter / Level Hub Structure.
+
+
+
+
+---
+
+
+14. The visual language should alternate by scene weight
+
+
+Current file direction:
+Not formalized, though implied in your references.
+
+
+New canon direction:
+You want a hybrid presentation:
+
+
+sprite/background conversational style for ordinary scenes
+
+
+event-CG / still-scene expression style for intimacy and tension
+
+
+more cinematic scene framing for rituals and climaxes
+
+
+
+
+What you’re going for:
+To save budget, preserve emotional weight, and avoid every scene needing full cinematic treatment.
+
+
+File action:
+New file: Presentation Grammar / Scene Tiering.
+
+
+
+
+---
+
+
+15. Anthony is now the working name of the Priest
+
+
+Current file direction:
+The uploaded files still largely refer to him as “the Priest.”
+
+
+New canon direction:
+Use Anthony as the character’s working name, while retaining “the Priest” as role/title framing where useful.
+
+
+What you’re going for:
+You want cleaner character handling once the story becomes more relational and structurally complex.
+
+
+File action:
+Global terminology pass later.
+
+
+
+
+---
+
+
+Exploratory / not yet locked
+
+
+These should not be merged into core canon yet unless you say so.
+
+
+A. Rue / female manifestation
+
+
+Very strong idea, but still exploratory. It would affect:
+
+
+Authority rules
+
+
+relationships
+
+
+ritual compatibility
+
+
+player expectations
+
+
+later story architecture
+
+
+
+
+Recommendation: keep in a Future Ideas / Experimental Canon file for now.
+
+
+B. Monster / incubus / fetish side stories
+
+
+Useful as separate unlockable content, but not core canon structure.
+
+
+Recommendation: separate Restricted Vault / Side Story Taxonomy file.
+
+
+C. Exact memory-reset / reality-reset strength after witch incidents
+
+
+You’ve moved toward:
+
+
+not full wipes
+
+
+not full public clarity
+
+
+partial normalization and skepticism
+
+
+
+
+But the exact rule is still unsettled.
+
+
+Recommendation: decide in the new World State & Visibility Rules file.
+
+
+
+
+---
+
+
+Summary of the new direction in one paragraph
+
+
+You are moving the project toward a structure where Sunshine Residence becomes a larger, more socially explicit trapped-house death game, the modern world remains skeptical but increasingly strained by anti-recordable supernatural events, Anthony’s life after survival becomes much more about priest duties, politics, possessions, bound-witch maintenance, and character time between major witch confrontations, and the game itself splits into a serious theory-driven main story plus more mechanical, replayable short stories and ritual side content. The result is a game with fewer but more important witches, much stronger tonal contrast, less repetition, and clearer room for both story and systems.
+
+
+
+
+---
+
+
+If you want, next I can turn this into a Replacement File Plan with exact filenames like:
+
+
+World State and Visibility Rules.md
+
+
+Sunshine Residence Incident v2.md
+
+
+Main Story vs Short Stories.md
+
+
+Bound Witches v2.md
+
+
+Master Timeline v2.md
+
+
+
+
+so you can feed Codex a clean structure instead of a pile.
+
+
+
+
+Yeah — I compared the current direction we built in chat against the uploaded canon docs, and there are a few big divergences, a few quiet clashes inside the docs themselves, and a clear path to compress everything for Codex.
+
+
+Relevant file set I compared against:
+
+
+
+
+Biggest diffs: current chat vs uploaded docs
+
+
+1. Sunshine Residence has become much bigger and more social than the prologue file
+
+
+The current prologue file still presents Sunshine Residence as mostly:
+
+
+warm slice-of-life
+
+
+party trigger
+
+
+survival, breaches, ration fight
+
+
+Satella vow and massacre
+
+
+
+
+That file does not yet include the newer direction where Sunshine Residence becomes a Zathura / Jumanji / Hearts-game hybrid with:
+
+
+chained party games
+
+
+explicit social pressure and hidden rules
+
+
+sealing stones as an ongoing meta-game
+
+
+hollows as repeated consequences of “losing”
+
+
+outside witnesses seeing fragments through the veil
+
+
+the slow decay from social embarrassment to moral collapse to massacre
+
+
+
+
+So the uploaded prologue is still too simple compared to where you now want the Residence to go. 
+
+
+2. The “before classes / first semester” setup has drifted
+
+
+The uploaded prologue and timeline still frame Sunshine Residence around the last day before classes and an early-college start. 
+
+
+Your newer direction is stronger:
+
+
+second semester
+
+
+pre-existing relationships
+
+
+existing couples, rivalries, reputations
+
+
+failed attempts by Anthony to fit in
+
+
+“dream college life already failed” energy
+
+
+
+
+That is a real canon change, not just extra flavor.
+
+
+3. Bound Witches are now moving toward “fewer, more central, more persistent,” but the docs still assume a broader, more open-ended post-battle loop
+
+
+The Bound Witches doc is already pretty strong and says:
+
+
+one reality
+
+
+one battle
+
+
+post-battle maintenance
+
+
+ongoing relationship progression
+
+
+bound witches stay in their region
+
+
+no alternate realities or resets 
+
+
+
+
+But your newer direction adds:
+
+
+fewer witches total
+
+
+each witch stays relevant much longer
+
+
+Holy Defilement used on all major witches
+
+
+more time between witch encounters
+
+
+more priest duties and lower-tier cases between them
+
+
+possible reality smoothing / memory correction in towns after disasters
+
+
+possible reassignment / movement of bound witches in some cases
+
+
+
+
+There is also an internal clash already:
+
+
+Bound Witches says witches remain in the region where they were broken. 
+
+
+Q&A says bound witches can be summoned and assigned elsewhere if the Priest has enough binding power. 
+
+
+
+
+That needs a canon ruling.
+
+
+4. The world-state has expanded beyond what the current files say
+
+
+The uploaded docs already support a world waking back up after the Hero’s death and the infant-death Witch Game. 
+
+
+But today you added a stronger public-facing rule:
+
+
+the world is modern and secular
+
+
+supernatural events can be seen with the naked eye
+
+
+they cannot be reliably recorded
+
+
+reality partially corrects itself
+
+
+mass belief stays skeptical
+
+
+governments, churches, and secret organs know more than the public
+
+
+even the Lost City remains half-conspiracy, half-black-zone mystery
+
+
+
+
+That system is not yet consolidated into a proper world-state file.
+
+
+5. The game structure has changed a lot, and the docs do not reflect it
+
+
+Your current design is now much clearer:
+
+
+Main story
+
+
+theory-driven
+
+
+low-stat or no-stat
+
+
+chapter/level progression
+
+
+priest duties, investigations, politics, possessions, ordinary Church work
+
+
+hub-based location picking
+
+
+selective ritual / combat sequences
+
+
+
+
+Short stories / side material
+
+
+per-witch isolated stat systems
+
+
+replayable erotic combat loops
+
+
+route endings
+
+
+unlockable moves and positions
+
+
+non-canon or canon-soft outcomes
+
+
+also separate incubus / monster fetish side stories
+
+
+
+
+None of that is formalized in the uploaded lore files yet. The old docs still feel like one unified narrative/gameform.
+
+
+6. Anthony’s name is new
+
+
+The docs still use “the Priest” as the main identity. The newer wiki direction names him Anthony. That is a global consistency change.
+
+
+7. Rue / female manifestation is completely outside the file set
+
+
+That idea is not reflected anywhere in the uploaded docs. It’s a major later-story metaphysical addition and should stay out of the main canon spine until you decide it is locked.
+
+
+8. Short-story demon/incubus fetish material is also outside the canon docs
+
+
+Same here. This is better treated as a separate content taxonomy document, not mixed into the Priest bible.
+
+
+
+
+---
+
+
+Quiet clashes already inside the uploaded docs
+
+
+These are worth fixing even before adding new ideas.
+
+
+A. Prologue Part 1 currently contains two layers of canon in one file
+
+
+The file begins with:
+
+
+first session
+
+
+no soul-reading
+
+
+clinical recounting
+
+
+
+
+Then later in the same file it appends the newer second-session logic:
+
+
+younger self
+
+
+confidante soul-reading
+
+
+journalist memory feeding into the second session 
+
+
+
+
+That material should be split into:
+
+
+Prologue Part I: Sunshine Residence / Session 1
+
+
+Prologue Part II: Journalist Memory / Session 2
+
+
+
+
+B. Bound Witch locality vs mobility
+
+
+Already mentioned:
+
+
+one doc says bound witches stay local
+
+
+another says they can be reassigned
+
+
+
+
+You need a single rule.
+
+
+C. “No contradictions remain” is no longer true
+
+
+The timeline file claims everything is aligned and contradiction-free. 
+
+
+
+
+That is no longer true after today’s changes:
+
+
+Sunshine Residence structure
+
+
+world-state visibility rules
+
+
+hub/chapter story format
+
+
+low witch count / expanded maintenance structure
+
+
+short-story architecture
+
+
+possible Rue manifestation
+
+
+
+
+D. “Town does not reset” may now need a narrower version
+
+
+The Bound Witches file says the town retains all consequences and there is no reset. 
+
+
+But your newer world idea seems more like:
+
+
+reality does not fully reset
+
+
+but memory, interpretation, and evidence can soften or normalize
+
+
+some towns know a witch exists, some half-know, some deny it
+
+
+
+
+That is not the same thing as a hard reset, but it is different from “everyone remembers exactly what happened.”
+
+
+
+
+---
+
+
+What feels canon-stable vs still exploratory
+
+
+High confidence, should become the new spine
+
+
+Sunshine Residence as a more elaborate social-death-game arc
+
+
+second-semester setup instead of before-classes setup
+
+
+sealing stones / hollows / outside witness fragments
+
+
+secular modern world with supernatural anti-recordability
+
+
+fewer witches, more recurring bound-witch relationships
+
+
+larger role for priest duties, Church politics, possessions, lower entities, and ordinary missions
+
+
+main story vs short-story split
+
+
+hub-based level/chapter progression
+
+
+
+
+Medium confidence, should be isolated until locked
+
+
+Rue / female manifestation
+
+
+detective male triangle figure
+
+
+incubus demon anthology
+
+
+exact degree of town memory correction after witch incidents
+
+
+whether bound witches can ever be reassigned geographically
+
+
+
+
+
+
+---
+
+
+My recommendation for the new file set
+
+
+Don’t try to patch every old PDF. Replace the spine with a smaller canon stack.
+
+
+Canon Core
+
+
+1. World State & Visibility Rules
+
+
+secular modern world
+
+
+anti-recordability
+
+
+reality correction
+
+
+institutions that know more
+
+
+public skepticism
+
+
+
+
+
+
+2. Anthony / Priest Master File
+
+
+biography
+
+
+Sunshine Residence survivor
+
+
+branding
+
+
+Church years
+
+
+merger
+
+
+current role
+
+
+leave Rue out unless canonized
+
+
+
+
+
+
+3. Sunshine Residence Incident
+
+
+second-semester setup
+
+
+party-game ladder
+
+
+sealing stones
+
+
+hollows in-residence
+
+
+outside witness fragments
+
+
+accidental vow
+
+
+massacre
+
+
+
+
+
+
+4. Authority / Intent-Causality
+
+
+keep most of what you already have
+
+
+clean up any obsolete assumptions
+
+
+
+
+
+
+5. Bound Witches & Maintenance
+
+
+fewer witches
+
+
+one continuity
+
+
+maintenance central
+
+
+decide locality vs reassignment
+
+
+
+
+
+
+6. Master Timeline v2
+
+
+rebuilt from scratch with today’s canon
+
+
+
+
+
+
+7. Game Structure Bible
+
+
+main story chapters/levels/hub
+
+
+short stories
+
+
+maintenance rituals
+
+
+side-story taxonomies
+
+
+combat mode split
+
+
+
+
+
+
+
+
+Archive / Deprecated
+
+
+older “final canon” files that were final at the time but are now superseded
+
+
+brainstorming Q&A
+
+
+any alt-structure notes
+
+
+old prologue versions
+
+
+
+
+
+
+---
+
+
+Best workflow with Codex
+
+
+Your idea is good. The clean workflow is:
+
+
+1. You give Codex only the new canon core files
+
+
+
+
+2. You put old PDFs in an Archive / Deprecated folder
+
+
+
+
+3. You keep a separate Contradictions.md
+
+
+
+
+4. Then ask Codex to:
+
+
+compress phrasing
+
+
+unify terminology
+
+
+point out internal clashes
+
+
+rebuild the timeline
+
+
+preserve locked canon, archive superseded ideas
+
+
+
+
+
+
+
+
+That will work much better than dumping every old “final” file together.
+
+
+
+
+---
+
+
+My read of the biggest live decisions we need from you before rewriting files
+
+
+These are the real forks:
+
+
+1. Sunshine Residence
+
+
+fully adopt second-semester social ecosystem?
+
+
+
+
+
+
+2. Bound witches
+
+
+fixed-local or movable under conditions?
+
+
+
+
+
+
+3. Reality correction
+
+
+interpretation blur only, or partial memory erosion too?
+
+
+
+
+
+
+4. Game structure
+
+
+fully canonize main story vs short-story split?
+
+
+
+
+
+
+5. Rue
+
+
+canon core, later optional, or archive for now?
+
+
+
+
+
+
+
+
+
+
+---
+
+
+Best next move
+
+
+The cleanest next move is:
+
+
+I give you a Canon Diff Sheet
+
+
+then a Replacement File List
+
+
+then I draft the first two replacement files:
+
+
+1. World State & Visibility Rules
+
+
+
+
+2. Sunshine Residence Incident v2
+
+
+
+
+
+
+
+
+That would give Codex a much cleaner backbone than the current file pile.
+
+
+
+
+
+
+I also kinda have fetishes that can't be realistically explored with the Priest's story so maybe I could have other short unlockable side stories about an incubus demon taking on different forms like Minotaurs and tentacle monsters that go down on humans that mess with cursed artifacts I guess  as also kinda a villain world building side short stores where the moral weight isn't there coz you're playing as the diddiest demon fucking curious mortals for messing with the unknown. I don't know I just had a size difference monster fetish too I wanted to explore
+
+
+
+
+Oh and I did say the modern world is secular and doesn't believe too much in the supernatural but I guess after thr events of thr Sunshine Residence other places in the world also experience a surge in the supernatural but because reality corrects itself the world doesn't go into panic but it doesn't mean full memory wipes for everyone I guess things happen that just cause skepticism at times like while veils can be seen with the naked eye you can't take out your camera and show these supernatural things happening on record they just don't show, sometimes lone people are targets or whatever so while the world is waking up to this it's still not taken seriously more so like a joke at times but the ones in power like I guess secret police, governments and churches are working to restore forces to fight powers that be and looking for people with authorities I guess also even the end game city covered in veils with witches ruling the place becomes something like 28 weeks/years later movies where it's still a mystery what's going on with the city as there's so much friction to finding out even conspiracies go around
+
+
+
+
+Well since I decided the pace of the game and number of witches would be low then Holy Defilement is used for all the Witches I guess they are the highest supernatural level like Umineko but not at that level so they are big entities and time between a new witch enemy fight would be a lot I guess like I said earlier there would be church politics, other duties, townspeople, lower entities like demons, magical girls, monsters, ghosts hauntings, conjuring style possessions , hanging out, drama and a whole lot and also maintenance rituals and more like Bible Black and the other non battle games in JSK as seen in your knowledge base, extra stories post battle with the witch so more time is spent with one witch, you can search for me all the games we mentioned and story beats to get what I'm going for
+
+
+
+
+Well for the Sunshine Residence I'm going more like Zathura the Jumanji like movie trapped in a house making decisions and taking turns and arguing and all the supernatural stuff happening I guess also like Euphoria but as excessive in sex but in intensity and I guess they'd get to the point where they heat up to be more like death games when nearing the climax but also thr massacre isn't sudden but a decay towards it. When I meant Dokyusei Summer bangin I meant I like it's format where it's scene based but not every frame is just changing movements or a new scene but I guess the scene be a sprite of itself like we have a scene if someone sitting beside the pov of the player it's not a sprite background situation but a still image where facial expressions change and maybe after some time the scene changes I guess it could be that style plus the sprite style I don't know if you get what I mean how Japanese vns do it or better yet how Western 3d visual novels do it with stuff like Being a dik
+
+
+
+
+
+
+Yeah like I wanted to get also elements of control, corruption and  power exchange in there too without turning it into a dating game too but have breathers for contrast and also have normal missions like sermons, maybe have missions like they have with possessions in the conjuring but with a holy defilement twist, corruption and purification with townspeople and also people are able to some degree choose what they wanna experience that time to some degree as in story progression is experienced in levels and chapters, a level can have multiple chapters that can be taken in whichever order the player wants whether it's a chapter to go watch a movie with the occult girls or go to some demon realm to stop a catastrophe obviously each having varying game mechanics if there are game mechanics or just normal visual novel format and difficulty, a player could cancel a chapter or restart or start from another checkpoint if they want and also the difficulty and length estimation they may get, some chapters are mandatory to got through and some unlock other chapters in the level to continue with the story and some are skippable and some are just repeatable missions to earn money and others are maintenance rituals short missions that already have covered story but just repeatable to level up or progress relationship with witch in whatever activity that's repeatable and then on to the next level with new chapters but not going for gameplay that's too gamey I guess I'd make it subtle and missions are more so picked by picking a place in the town hub rather than a menu
+
+
+
+
+
+
+Well I guess a goal in that change is to take more of a break from witches and fast pace storytelling and have the Priest have other Priest duties and spend time doing talking too that might save budgets and prevent burnout and also not having every scene be very important I could switch formats back and forth from scene based storytelling to sprite based and backgrounds like summertime saga
+
+
+
+
+To reduce repetition maybe I could make it so that the first witch encounter already teaches a lot about the Holy Defilement ritual and then maintenance rituals take a much bigger role meaning witches that are defeated in the story also become intergral to the ongoing story as well so the number of them I would make is reduced, like maybe change their nature to be more like entities that also live a disguised human life but slowly or in unexpected ways cause issues in regions they are situated, they are investigated, confronted and defeated but Holy Defilement heavily supresses their power and the economy of imprisonment is just too expensive, killing them only scatters their energy for them to be reborn elsewhere later so being binded by the Priest and having a lifetime getting back and forth to regain power and continue their ways is the continuing relationship so I guess they can alternate between monstrous forms and I guess they are more so metaphysical meaning even if they cause disaster in a town when conflict is resolved the town also resets in certain ways maybe people's interpretation of what was happening is different or memories are wiped something that brings it back to a new norm people can know or not know a witch exists in their town but I guess situations are different so it could alternate betweens action and spectacle, horror or apocalyptic imagery while the world isn't thrown into panic and I guess also the Priest could have other uses for Holy Defilement just as healing, binding or punishment for other duties
+
+
+
+
+Like also being able to explore sexuality as a whole and also allowing for enemies other than Witches like underling great demons or spirits that are close to being as strong as Witches but take on male forms so a  female form if Holy Defilement is needed could be compatible, also too for NPCs the Priest can perform miracles or grant blessed bodies for men and women alike because he can get intimate with both. Also things like espionage or an identity change for convenient times
+
+
+
+
+So like what if the Priest was able to gender bend into a female form, like it's him but also a bit different in personality and continuity is still the same but it's feeling isn't in full resonance obviously things like hormones and feelings obviously, I mean would it not make sense since his power is to dominate and submit others through sex that he's able to control his sexuality plus also the world  isn't just witches there's hollows and demons as well which could be male forms but also I could have a third character that the Priest is close to emotionally besides the occult girls which could be another male character and make a type of a love triangle between the 4 or rather 5 characters which is the Priest and his other persona Rue, the two occult girls and maybe like a detective police officer kind of archetype who does work with the Church and occult at times A Leon Kennedy kinda character, so the Priest can be a lot of things to the one's close to him, a lover and Gaurdian to the occult girls and also be a friend in a girl type of way and a partner or superior but also submissive and feminine around a guy obviously this female form just comes late in the story in a desperate situation to solve something but also isn't just used casually
+
+
+
+
+
+
+Yeah while also having routes to the ending of these short stories and the format of points regarding thr specific Witch you're dealing with after every win or loss you are given points to unlock new crossing moves, upgrade stats like strength and speed at which Cursed and Blessed Energy is reproduced to get more turns, new positions depending on how the route ends, pretty much for replayability as it's kinda canon or at least outcomes aren't made canon in the main story so optimized for replayability with player when first fighting they always lose, come back with upgraded stats and continue evening the playing field until they are now able to control the battle strategizing routes to take or crossing moves qtes that lead to new sex positions or Lust rituals so even stats are decoupled from main story but also not universal but every Witch encounter in short stories having it's own stats system
+
+
+
+
+
+
+So like is it better to have a short stories mode where it's where I include sex mechanics like the turn based fighting and conversation games of jsk with sex loops but keep the main story more serious or at least by making dedicated short stories I ensure that the main story doesn't need to bend Witch Games and Holy Defilement to those mechanics keeping the stories more authentic and serious since it doesn't always need mechanics but more normal ways of crafting scenes according to the power system and short stories are unlocked as stories occurring in somewhere between chapters of the story so also the main story only has  stories that advance the plot while maintaining tone while having the short stories answer the daily life and questions of how exactly the Priest lives like bonus details and a more complicit experience
+
+
+
+
+
+
+I guess a good transition would be like Resident evil 8 to 9 I don't know how they did it but the predecessor was like horror in a house and powerlessness and now the sequel is you fighting vampires and Magneto like bosses at scale haven't played both but it seemed like people liked it, I wouldn't want it to have the feeling of claustrophobic horror and in the middle of it Leon Kennedy shows up, hands you a gun and you both bulldoze the place to freedom. Also since Sunshine Residence is where a lot of stroy setup and tragedy happens and multiple casts you're supposed to care about are it's likely this would end up as the longest most invested Witch Game in the game and others going forward wouldn't make sense to be that long and with someone powerful as the protagonist being there, but you're right to try and keep it horror and intimate as much as possible
+
+
+Well hollows are actually just the result of being induced with a lot of Cursed Energy, this can be directly from a Witch who wants control of you even without a game and even in one or just arbitrarily induced like how failed merger trials are, hollows are hostile but also dangerous because they can be influenced and possesed by Witches or demons into a new form of consciousness that serves them and if someone becomes a hollow they have to be killed because their body and Cursed energy are one so they will forever be a husk of themselves
